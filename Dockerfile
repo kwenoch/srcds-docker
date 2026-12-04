@@ -74,6 +74,7 @@ ENV SRCDS_PLATFORM="${SRCDS_PLATFORM}"
 
 ENV STEAM_APPID="4020"
 ENV SRCDS_ARGS="-game garrysmod +maxplayers 16 +exec server.cfg +map gm_construct"
+ENV SRCDS_BETA="public"
 
 EXPOSE 27015/udp
 EXPOSE 27015/tcp
